@@ -1,26 +1,26 @@
 class HeliosdbProxy < Formula
   desc "PostgreSQL wire proxy: pooling, Transaction Replay, LSN routing & 1-hop sharding"
   homepage "https://github.com/HeliosDatabase/HeliosDB-Proxy"
-  version "3.6.0"
+  version "3.6.1"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/HeliosDatabase/HeliosDB-Proxy/releases/download/v3.6.0/heliosdb-proxy-macos-aarch64.tar.gz"
-      sha256 "22d8b7353a195d8aff121ddaecd6f533f3dbd4ab5cf518ddb09aff62ab2f873e"
+      url "https://github.com/HeliosDatabase/HeliosDB-Proxy/releases/download/v3.6.1/heliosdb-proxy-macos-aarch64.tar.gz"
+      sha256 "837095bae1962549f9d6662f026aca679b91944870ca1e44982411945c2658fd"
     else
-      url "https://github.com/HeliosDatabase/HeliosDB-Proxy/releases/download/v3.6.0/heliosdb-proxy-macos-x86_64.tar.gz"
-      sha256 "ccd51f97a4809e4747b59855cb15b40dfd2add629517ec78c8fda8a53dd98437"
+      url "https://github.com/HeliosDatabase/HeliosDB-Proxy/releases/download/v3.6.1/heliosdb-proxy-macos-x86_64.tar.gz"
+      sha256 "4346957b5c33fa3b94434c4a801ac7a162715e491044c5a7d086f69a73f33933"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/HeliosDatabase/HeliosDB-Proxy/releases/download/v3.6.0/heliosdb-proxy-linux-aarch64.tar.gz"
-      sha256 "1aa6657bb95ac2cd362c1977522747a7bdcc4f781628a1a05ad40bdd9a02af8c"
+      url "https://github.com/HeliosDatabase/HeliosDB-Proxy/releases/download/v3.6.1/heliosdb-proxy-linux-aarch64.tar.gz"
+      sha256 "232e121cea4bd3db31f8cbf395d2e2ac06e9ed492e2b3810b7221d0e01247563"
     else
-      url "https://github.com/HeliosDatabase/HeliosDB-Proxy/releases/download/v3.6.0/heliosdb-proxy-linux-x86_64.tar.gz"
-      sha256 "a0ef5b9e2c7ede992f5d434e4605177e33a6ec314bcb8eddb12d7d431ae78c5d"
+      url "https://github.com/HeliosDatabase/HeliosDB-Proxy/releases/download/v3.6.1/heliosdb-proxy-linux-x86_64.tar.gz"
+      sha256 "304f631647e05546efdd055665cee2c8a63443907fd54fb6d676178b27884b0d"
     end
   end
 
