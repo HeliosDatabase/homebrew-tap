@@ -1,24 +1,24 @@
 class HeliosdbNano < Formula
   desc "Single-binary transactional SQL, vector, BM25, branching & BaaS database"
   homepage "https://github.com/HeliosDatabase/HeliosDB-Nano"
-  version "5.6.0"
+  version "5.6.1"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/HeliosDatabase/HeliosDB-Nano/releases/download/v5.6.0/heliosdb-nano-v5.6.0-aarch64-apple-darwin.tar.gz"
-      sha256 "e161f84496454616f4c012c3c79f89e8cc83c62020b070320af36673f926894b"
+      url "https://github.com/HeliosDatabase/HeliosDB-Nano/releases/download/v5.6.1/heliosdb-nano-v5.6.1-aarch64-apple-darwin.tar.gz"
+      sha256 "0813ccb2db1115454163453877c7e22d455c303bebd2f1c8124e9a609d71b14d"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/HeliosDatabase/HeliosDB-Nano/releases/download/v5.6.0/heliosdb-nano-v5.6.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "af6461648c7f4b2770f24c3484cfbae2a08a736ea55b0ffa8c8aa7f12c0c0625"
+      url "https://github.com/HeliosDatabase/HeliosDB-Nano/releases/download/v5.6.1/heliosdb-nano-v5.6.1-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "88fb64ccb4be1a195b2c058e8836511d17728b96fb39bf8b1a778a482a285f9a"
     end
     on_arm do
-      url "https://github.com/HeliosDatabase/HeliosDB-Nano/releases/download/v5.6.0/heliosdb-nano-v5.6.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "0f7192b85eaf93591ca898ae4d4ae17fb295c5991db323739905b9c3380fc191"
+      url "https://github.com/HeliosDatabase/HeliosDB-Nano/releases/download/v5.6.1/heliosdb-nano-v5.6.1-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "3e914d643c68fbe128d250d26bb598f8294d668ae2c33b94386d8126a2010967"
     end
   end
 
